@@ -1,4 +1,4 @@
-name: Keep Streamlit app awake
+.name: Keep Streamlit app awake
 
 on:
   schedule:
